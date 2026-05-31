@@ -1,0 +1,127 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Flores Encanto</title>
+<style>
+*{box-sizing:border-box}
+body{font-family:Arial,sans-serif;margin:0;background:#fff9fa;color:#2b1d22}
+.top{display:flex;justify-content:space-around;padding:10px;background:#fff5f7;font-size:14px;border-bottom:1px solid #f0dce2}
+.header{display:flex;align-items:center;gap:28px;padding:20px 42px;background:#fff}
+.logo{font-family:Georgia,serif;font-size:48px;color:#a32d55;line-height:.85}
+.logo span{font-style:italic;font-size:32px;font-weight:400}
+.search{flex:1}.search input{width:100%;padding:16px 24px;border-radius:34px;border:1px solid #e5cad2;font-size:15px}
+.actions{display:flex;gap:22px;font-weight:bold;color:#5a2637}
+.menu{display:flex;align-items:center;gap:26px;padding:14px 42px;background:#fff;border-top:1px solid #f1e0e5;border-bottom:1px solid #f1e0e5;font-size:14px}
+.delivery{background:#9d204a;color:white;padding:13px 18px;border-radius:6px}
+.hero{height:400px;background:linear-gradient(90deg,rgba(255,232,238,.98) 0%,rgba(255,232,238,.75) 42%,rgba(255,232,238,.2) 100%),url('https://images.unsplash.com/photo-1520763185298-1b434c919102?q=80&w=1600&auto=format&fit=crop');background-size:cover;background-position:center;display:flex;align-items:center;padding-left:120px;position:relative}
+.hero h1{font-family:Georgia,serif;font-size:70px;color:#9d204a;margin:10px 0;line-height:.92;font-weight:400}
+.hero .small{letter-spacing:5px;color:#9d204a}.price{font-size:30px;color:#9d204a}.price strong{font-size:72px}
+.btn{background:#9d204a;color:white;border:none;border-radius:6px;padding:15px 50px;font-weight:bold;text-decoration:none;display:inline-block}
+.dots{position:absolute;bottom:18px;left:50%;font-size:30px;color:#9d204a}
+.features{display:grid;grid-template-columns:repeat(5,1fr);background:#fff;padding:18px 28px;text-align:center;border-bottom:1px solid #eee;color:#3a262d}
+.features div{border-right:1px solid #f0dce2}.features div:last-child{border:0}
+.cats{display:flex;gap:28px;padding:30px 42px;background:#fff;overflow:auto;align-items:center}
+.cat{text-align:center;min-width:125px;color:#8f2448}
+.circle{width:122px;height:122px;border-radius:50%;background:#fff;border:3px solid #f0dce2;display:flex;align-items:center;justify-content:center;overflow:hidden;margin-bottom:10px}
+.circle img{width:100%;height:100%;object-fit:cover}
+.section{padding:26px 42px}
+.section-title{display:flex;align-items:center;gap:25px;color:#9d204a;font-family:Georgia,serif}
+.section-title:after{content:"";height:1px;background:#e9bbc8;flex:1}
+.products{display:grid;grid-template-columns:repeat(5,1fr);gap:22px;padding:0 42px 28px}
+.card{background:#fff;border:1px solid #eedce1;border-radius:10px;overflow:hidden;position:relative}
+.badge{position:absolute;top:12px;left:12px;background:#d93e62;color:#fff;border-radius:4px;padding:6px 10px;font-size:12px;font-weight:bold}
+.heart{position:absolute;top:12px;right:12px;color:#9d204a;font-size:24px}
+.pic{height:230px;background:#fff0f3}.pic img{width:100%;height:100%;object-fit:cover}
+.info{text-align:center;padding:18px}
+.info h3{font-size:16px;min-height:42px}
+.old{text-decoration:line-through;color:#999;font-size:12px}
+.money{font-size:23px;color:#9d204a;font-weight:bold;margin:8px 0}
+.buy{background:#9d204a;color:white;border:0;border-radius:5px;padding:12px;width:100%;font-weight:bold}
+.banners{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;padding:5px 42px 35px}
+.banner{height:170px;border-radius:10px;overflow:hidden;position:relative;background:#f8dde5}
+.banner img{width:100%;height:100%;object-fit:cover;opacity:.75}
+.banner div{position:absolute;top:22px;left:24px;width:45%;color:#8d2346}
+.banner h3{font-family:Georgia,serif;font-size:27px;font-weight:400;margin:0 0 12px}
+.news{background:#fff0f3;padding:22px 42px;display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:20px;align-items:center}
+.news input{padding:15px;border:0;border-radius:4px}
+.footer{background:#fff;padding:30px 42px;display:grid;grid-template-columns:1.3fr 1fr 1fr 1.2fr;gap:30px;border-top:1px solid #f1dce2}
+.whats{position:fixed;right:24px;bottom:20px;background:#18b84f;color:white;padding:15px 22px;border-radius:32px;text-decoration:none;font-weight:bold;box-shadow:0 4px 20px #999}
+@media(max-width:1050px){.products{grid-template-columns:repeat(2,1fr)}.features,.banners,.footer,.news{grid-template-columns:1fr 1fr}.hero{padding-left:35px}.hero h1{font-size:48px}.actions{display:none}}
+</style>
+</head>
+<body>
+
+<div class="top"><div>🚚 Entrega para todo o Brasil</div><div>💬 Compre pelo WhatsApp (11) 98765-4321</div><div>📅 Agende a entrega</div><div>📍 Rastrear pedido</div><div>❔ Ajuda</div></div>
+
+<div class="header">
+<div class="logo">Flores<br><span>encanto</span></div>
+<div class="search"><input placeholder="Digite o produto que deseja procurar"></div>
+<div class="actions"><div>Entrar</div><div>♡ Favoritos</div><div>🛒 Carrinho</div></div>
+</div>
+
+<div class="menu">
+<div class="delivery">📍 Buscar por endereço de entrega</div>
+<div>PRESENTES</div><div>BUQUÊS</div><div>ARRANJOS</div><div>TIPOS DE FLORES</div><div>OCASIÕES</div><div>DATAS ESPECIAIS</div><div style="color:#d71945;font-weight:bold">OFERTA 24H</div>
+</div>
+
+<section class="hero">
+<div>
+<div class="small">OFERTA ESPECIAL</div>
+<h1>Tulipas para<br>encantar</h1>
+<div class="small">A PARTIR DE:</div>
+<div class="price">R$ <strong>79</strong>,90</div>
+<a class="btn">COMPRE AGORA</a>
+</div>
+<div class="dots">● ○ ○ ○</div>
+</section>
+
+<div class="features">
+<div>🚚 <b>Entrega para todo o Brasil</b><br><small>Com frete rápido e seguro</small></div>
+<div>🌸 <b>Flores frescas</b><br><small>Selecionadas com carinho</small></div>
+<div>👑 <b>Clube de assinatura</b><br><small>Todo mês, um encanto novo</small></div>
+<div>🕘 <b>Agende o horário</b><br><small>No dia que preferir</small></div>
+<div>💬 <b>Compre pelo WhatsApp</b><br><small>Atendimento rápido</small></div>
+</div>
+
+<div class="cats">
+<div class="cat"><div class="circle"><img src="https://images.unsplash.com/photo-1520763185298-1b434c919102?q=80&w=400&auto=format&fit=crop"></div>Tulipas</div>
+<div class="cat"><div class="circle"><img src="https://images.unsplash.com/photo-1518895949257-7621c3c786d7?q=80&w=400&auto=format&fit=crop"></div>Rosas</div>
+<div class="cat"><div class="circle"><img src="https://images.unsplash.com/photo-1562690868-60bbe7293e94?q=80&w=400&auto=format&fit=crop"></div>Rosas Encantadas</div>
+<div class="cat"><div class="circle"><img src="https://images.unsplash.com/photo-1561181286-d3fee7d55364?q=80&w=400&auto=format&fit=crop"></div>Buquês</div>
+<div class="cat"><div class="circle"><img src="https://images.unsplash.com/photo-1490750967868-88aa4486c946?q=80&w=400&auto=format&fit=crop"></div>Arranjos</div>
+<div class="cat"><div class="circle"><img src="https://images.unsplash.com/photo-1587317999747-2a1d52c6a81d?q=80&w=400&auto=format&fit=crop"></div>Orquídeas</div>
+<div class="cat"><div class="circle"><img src="https://images.unsplash.com/photo-1548907040-4baa42d10919?q=80&w=400&auto=format&fit=crop"></div>Chocolates com Flores</div>
+<div class="cat"><div class="circle"><img src="https://images.unsplash.com/photo-1513201099705-a9746e1e201f?q=80&w=400&auto=format&fit=crop"></div>Presentes</div>
+</div>
+
+<div class="section"><h2 class="section-title">DESTAQUES PARA VOCÊ ♡</h2></div>
+
+<div class="products">
+<div class="card"><span class="badge">MAIS VENDIDO</span><span class="heart">♡</span><div class="pic"><img src="https://images.unsplash.com/photo-1520763185298-1b434c919102?q=80&w=500&auto=format&fit=crop"></div><div class="info"><h3>Buquê de Tulipas Rosa</h3><div class="money">R$ 89,90</div><small>em até 3x de R$ 29,97</small><br><br><button class="buy">COMPRAR</button></div></div>
+<div class="card"><span class="badge">10% OFF</span><span class="heart">♡</span><div class="pic"><img src="https://images.unsplash.com/photo-1518895949257-7621c3c786d7?q=80&w=500&auto=format&fit=crop"></div><div class="info"><h3>Buquê Encanto de Rosas</h3><div class="money">R$ 129,90</div><small class="old">R$ 144,90</small><br><br><button class="buy">COMPRAR</button></div></div>
+<div class="card"><span class="badge">NOVIDADE</span><span class="heart">♡</span><div class="pic"><img src="https://images.unsplash.com/photo-1561181286-d3fee7d55364?q=80&w=500&auto=format&fit=crop"></div><div class="info"><h3>Arranjo Lírios e Rosas</h3><div class="money">R$ 149,90</div><small>em até 4x de R$ 37,47</small><br><br><button class="buy">COMPRAR</button></div></div>
+<div class="card"><span class="badge">20% OFF</span><span class="heart">♡</span><div class="pic"><img src="https://images.unsplash.com/photo-1548907040-4baa42d10919?q=80&w=500&auto=format&fit=crop"></div><div class="info"><h3>Caixa de Chocolates com Rosas</h3><div class="money">R$ 159,90</div><small class="old">R$ 199,90</small><br><br><button class="buy">COMPRAR</button></div></div>
+<div class="card"><span class="badge">MAIS VENDIDO</span><span class="heart">♡</span><div class="pic"><img src="https://images.unsplash.com/photo-1518709779341-56cf4535e94b?q=80&w=500&auto=format&fit=crop"></div><div class="info"><h3>Buquê de 24 Rosas Vermelhas</h3><div class="money">R$ 199,90</div><small>em até 5x de R$ 39,98</small><br><br><button class="buy">COMPRAR</button></div></div>
+</div>
+
+<div class="banners">
+<div class="banner"><img src="https://images.unsplash.com/photo-1561181286-d3fee7d55364?q=80&w=800&auto=format&fit=crop"><div><h3>Surpreenda quem você ama</h3><p>Buquês especiais</p><button class="buy">VER BUQUÊS</button></div></div>
+<div class="banner"><img src="https://images.unsplash.com/photo-1548907040-4baa42d10919?q=80&w=800&auto=format&fit=crop"><div><h3>Chocolates com Flores</h3><p>A combinação perfeita</p><button class="buy">VER OPÇÕES</button></div></div>
+<div class="banner"><img src="https://images.unsplash.com/photo-1490750967868-88aa4486c946?q=80&w=800&auto=format&fit=crop"><div><h3>Flores para todas as ocasiões</h3><p>Aniversário, amor e muito mais.</p><button class="buy">VER OCASIÕES</button></div></div>
+</div>
+
+<div class="news"><div>✉️ <b>Receba ofertas exclusivas</b><br><small>Ganhe 10% OFF na primeira compra</small></div><input placeholder="Digite seu melhor e-mail"><button class="btn">CADASTRAR</button></div>
+
+<div class="footer">
+<div><div class="logo">Flores<br><span>encanto</span></div><p>Encantamos momentos com flores frescas e muito amor.</p></div>
+<div><b>INSTITUCIONAL</b><p>Sobre nós<br>Trabalhe conosco<br>Política de privacidade</p></div>
+<div><b>AJUDA</b><p>Como comprar<br>Formas de pagamento<br>Prazos de entrega</p></div>
+<div><b>ATENDIMENTO</b><p>💬 (11) 98765-4321<br>Segunda a sábado: 8h às 20h<br>E-mail: contato@floresencanto.com.br</p></div>
+</div>
+
+<a class="whats">💬 Fale conosco pelo WhatsApp</a>
+</body>
+</html>
